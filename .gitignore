@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Data
+data/raw/*.csv
+data/processed/*.csv
+data/archive/*.csv
+
+# Docker
+.env
+.env.local
+.docker-compose.override.yml
+
+# Database
+*.sql
+!db/schema.sql
+!db/seed_data.sql
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+
+# OS specific
+.AppleDouble
+.LSOverride
